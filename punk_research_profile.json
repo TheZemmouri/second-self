@@ -1,0 +1,14 @@
+{
+  "format":"proposed-research-profile-not-native-import",
+  "project":"SECOND SELF",
+  "date":"2026-12-07",
+  "queries":{
+    "github":["isometric multiplayer game browser", "colyseus phaser social world", "tilemap pathfinding typescript", "multiplayer virtual world avatar"],
+    "arxiv":["generative agents virtual environments", "multiplayer game network synchronization", "social virtual worlds"],
+    "huggingface":["pixel art sprites", "game NPC dialogue"],
+    "crossref":["social virtual worlds player retention", "online game moderation", "multiplayer latency"],
+    "hackernews":["Sign in with ChatGPT", "Colyseus multiplayer", "browser multiplayer game"]
+  },
+  "promotion_gates":["source evidence", "license verified before reuse", "no automatic code execution", "reproducible benchmark", "project relevance", "security review"],
+  "status":"not installed or scheduled"
+}
